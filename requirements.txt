@@ -1,0 +1,10 @@
+streamlit==1.32.0
+langchain==0.1.12
+langchain-openai==0.1.1
+langgraph==0.0.26
+chromadb==0.4.24
+pydantic==2.6.4
+tenacity==8.2.3
+python-dotenv==1.0.1
+tavily-python
+langchain-community
