@@ -25,7 +25,7 @@ All functionality is exposed through an elegant, symmetric, scroll-free dashboar
 - **Persistent Graph Memory & Time-Travel Debugging:**  
   Integrates `SqliteSaver` checkpointing for isolated execution threads (`thread_id`), enabling robust session persistence, crash recovery, execution replay, and deep workflow auditing.
 
-- **Symmetric Scroll-Free UX:**  
+- **Symmetric UX:**  
   Engineered using Streamlit with fully customized CSS constraints to provide a locked-viewport interface featuring a professional Deep Azure / Midnight Blue visual system and non-scrolling split-pane layout.
 
 - **Dynamic Multilingual Fluidity:**  
